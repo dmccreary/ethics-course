@@ -204,7 +204,7 @@ The quizzes test concepts directly from the course learning graph:
 | quiz.md | docs/chapters/05-systems-thinking/ | Chapter 5 quiz |
 | quiz.md | docs/chapters/06-looking-for-leverage/ | Chapter 6 quiz |
 | quiz.md | docs/chapters/07-advocating-for-change/ | Chapter 7 quiz |
-| quiz.md | docs/chapters/08-capstone-project/ | Chapter 8 quiz |
+| quiz.md | docs/chapters/09-capstone-project/ | Chapter 8 quiz |
 | quiz-metadata.json | Each chapter folder | Per-chapter metadata |
 | quiz-bank.json | docs/learning-graph/ | Aggregate quiz bank |
 | quiz-generation-report.md | docs/learning-graph/ | This quality report |

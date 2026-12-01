@@ -5,8 +5,10 @@ generated_by: claude skill chapter-content-generator v0.03
 edited_by: Dan McCreary
 date: 2025-11-30
 version: 0.03
-image: /chapters/06-looking-for-leverage/leverage-cover.png
-og:image: /chapters/06-looking-for-leverage/leverage-cover.png
+image: chapters/06-looking-for-leverage/leverage-cover.png
+og:image: chapters/06-looking-for-leverage/leverage-cover.png
+social:
+  cards: false
 ---
 
 # Finding Leverage

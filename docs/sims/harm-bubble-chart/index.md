@@ -1,9 +1,9 @@
 ---
 title: Harmful Industries Bubble Chart
 description: Interactive 2D bubble chart comparing industries by gross harm to people (Y-axis) versus gross harm to planet (X-axis), with bubble size representing economic impact.
-image: /img/cover-preview.png
-og:image: /img/cover-preview.png
-twitter:image: /img/cover-preview.png
+image: img/cover-preview.png
+og:image: img/cover-preview.png
+twitter:image: img/cover-preview.png
 social:
    cards: false
 hide:

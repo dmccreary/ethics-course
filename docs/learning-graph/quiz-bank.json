@@ -143,7 +143,7 @@
     {
       "chapter": 8,
       "title": "Corporate Responsibility and Capstone Project",
-      "quiz_path": "../chapters/08-capstone-project/quiz.md",
+      "quiz_path": "../chapters/09-capstone-project/quiz.md",
       "questions": 12,
       "difficulty": "advanced",
       "concepts": [

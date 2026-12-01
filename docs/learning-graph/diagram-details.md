@@ -282,13 +282,13 @@
 
 **Total elements:** 2
 
-### [Data Credibility Pyramid for Capstone Research](../chapters/08-capstone-project/index.md#diagram-data-credibility-pyramid-for-capstone-research)
+### [Data Credibility Pyramid for Capstone Research](../chapters/09-capstone-project/index.md#diagram-data-credibility-pyramid-for-capstone-research)
 - **Type:** Unknown
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 0
 - **Difficulty:** Easy
 
-### [Impact Investment Decision Tree](../chapters/08-capstone-project/index.md#diagram-impact-investment-decision-tree)
+### [Impact Investment Decision Tree](../chapters/09-capstone-project/index.md#diagram-impact-investment-decision-tree)
 - **Type:** Unknown
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 1

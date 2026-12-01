@@ -1,9 +1,9 @@
 ---
 title: Technology Adoption Curve Infographic
 description: An interactive infographic visualizing the Technology Adoption Lifecycle Curve
-image: /sims/technology-adoption/technology-adoption.png
-og:image: /sims/technology-adoption/technology-adoption.png
-twitter:image: /sims/technology-adoption/technology-adoption.png
+image: sims/technology-adoption/technology-adoption.png
+og:image: sims/technology-adoption/technology-adoption.png
+twitter:image: sims/technology-adoption/technology-adoption.png
 social:
    cards: false
 ---

@@ -28,7 +28,19 @@ mkdocs build
 ```
 
 ### Deployment
-The site is deployed to GitHub Pages automatically. The `site/` directory is built locally and committed to the repository (note: this is non-standard as most MkDocs projects gitignore the site directory).
+The site is built and deployed via GitHub Actions (`.github/workflows/docs.yml`)
+on every push to `main`, using `zensical build --clean`. GitHub Pages source
+is set to "GitHub Actions." The `site/` directory is gitignored and never
+committed; it's only ever the ephemeral output of a local build or the CI job.
+
+This project also builds with **Zensical**, the Rust-based successor to
+MkDocs from the Material team (`zensical build`/`zensical serve`, in the
+`zensical` conda env — not the `mkdocs` env, since `mkdocs-material`'s
+`pymdown-extensions` pin conflicts with Zensical's). `mkdocs build --strict`
+remains the authoritative local check (catches nav/link breaks Zensical
+doesn't flag); `zensical build -s` is the faster one to iterate with. Never
+start or kill `mkdocs serve`/`zensical serve` — the author runs those in
+their own terminal.
 
 ## Content Structure
 
@@ -62,14 +74,19 @@ The `pymdownx.emoji` extension is configured in `mkdocs.yml` to enable:
 
 This is required for `docs/sims/index.md` to render the arrow icons in the MicroSim cards.
 
-## Custom MkDocs Plugin
+## Social Preview Images
 
-This project includes a custom **social_override** plugin (`plugins/social_override.py`) that:
-- Overrides MkDocs Material's default social card images
-- Allows custom Open Graph and Twitter card images via page metadata
-- Enables per-page social media preview customization
-
-The plugin is installed via `setup.py` and registered in `mkdocs.yml`.
+Per-page Open Graph / Twitter card images are driven by a page's own `image:`
+frontmatter, rendered via a theme override at `overrides/main.html`
+(`theme.custom_dir: overrides` in `mkdocs.yml`). This replaced a custom
+**social_override** MkDocs plugin (`plugins/social_override.py` +
+`setup.py`), which worked under MkDocs but had no Zensical equivalent
+(`hooks:`/custom plugins aren't supported there) — removed during the
+Zensical migration. Any page with `image:` frontmatter also needs
+`social: {cards: false}` frontmatter, since the `social` plugin's own
+auto-generated card has no per-page way to disable itself otherwise and
+would otherwise double-emit `og:image`/`twitter:image` tags alongside the
+override's.
 
 ## Content Conventions
 

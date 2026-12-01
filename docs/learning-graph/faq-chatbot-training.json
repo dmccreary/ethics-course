@@ -429,7 +429,7 @@
       "difficulty": "hard",
       "concepts": ["Capstone Project", "Reform Proposals", "Implementation Strategy", "Success Metrics"],
       "keywords": ["capstone", "project", "include", "components", "requirements"],
-      "source_links": ["docs/chapters/08-capstone-project/index.md", "docs/course-description.md"],
+      "source_links": ["docs/chapters/09-capstone-project/index.md", "docs/course-description.md"],
       "has_example": false,
       "word_count": 50
     },

@@ -1,9 +1,9 @@
 ---
 title: Critical Thinking Framework
 description: An interactive circular infographic that guides students through a systematic critical thinking process for evaluating ethical claims and industry data.
-image: /sims/critical-thinking/critical-thinking.png
-og:image: /sims/critical-thinking/critical-thinking.png
-twitter:image: /sims/critical-thinking/critical-thinking.png
+image: sims/critical-thinking/critical-thinking.png
+og:image: sims/critical-thinking/critical-thinking.png
+twitter:image: sims/critical-thinking/critical-thinking.png
 social:
    cards: false
 ---

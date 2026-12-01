@@ -1,9 +1,9 @@
 ---
 title: Cultural Fairness Frameworks Comparison
 description: Interactive matrix comparing how six cultural traditions conceptualize fairness across key dimensions
-image: /sims/fairness-frameworks/fairness-frameworks.png
-og:image: /sims/fairness-frameworks/fairness-frameworks.png
-twitter:image: /sims/fairness-frameworks/fairness-frameworks.png
+image: sims/fairness-frameworks/fairness-frameworks.png
+og:image: sims/fairness-frameworks/fairness-frameworks.png
+twitter:image: sims/fairness-frameworks/fairness-frameworks.png
 social:
   cards: false
 ---

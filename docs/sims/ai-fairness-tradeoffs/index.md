@@ -1,9 +1,9 @@
 ---
 title: AI Fairness Trade-offs Explorer
 description: Interactive simulation exploring why different algorithmic fairness definitions cannot all be satisfied simultaneously
-image: /sims/ai-fairness-tradeoffs/ai-fairness-tradeoffs.png
-og:image: /sims/ai-fairness-tradeoffs/ai-fairness-tradeoffs.png
-twitter:image: /sims/ai-fairness-tradeoffs/ai-fairness-tradeoffs.png
+image: sims/ai-fairness-tradeoffs/ai-fairness-tradeoffs.png
+og:image: sims/ai-fairness-tradeoffs/ai-fairness-tradeoffs.png
+twitter:image: sims/ai-fairness-tradeoffs/ai-fairness-tradeoffs.png
 social:
   cards: false
 ---

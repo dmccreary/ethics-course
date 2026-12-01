@@ -1,9 +1,9 @@
 ---
 title: Cognitive Bias Recognition Quiz
 description: An interactive quiz game that helps students recognize common cognitive biases in real-world scenarios and understand how these biases affect ethical reasoning.
-image: /sims/bias-classifier-quiz/bias-classifier-quiz.png
-og:image: /sims/bias-classifier-quiz/bias-classifier-quiz.png
-twitter:image: /sims/bias-classifier-quiz/bias-classifier-quiz.png
+image: sims/bias-classifier-quiz/bias-classifier-quiz.png
+og:image: sims/bias-classifier-quiz/bias-classifier-quiz.png
+twitter:image: sims/bias-classifier-quiz/bias-classifier-quiz.png
 social:
    cards: false
 ---

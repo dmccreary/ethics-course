@@ -1,8 +1,10 @@
 ---
 title: Evolution of Fairness Detection
 description: Interactive timeline showing how fairness detection evolved across species over 300 million years
-image: /sims/fairness-evolution/fairness-evolution.png
-og:image: /sims/fairness-evolution/fairness-evolution.png
+image: sims/fairness-evolution/fairness-evolution.png
+og:image: sims/fairness-evolution/fairness-evolution.png
+social:
+  cards: false
 ---
 
 # Evolution of Fairness Detection

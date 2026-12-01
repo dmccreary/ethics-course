@@ -1,8 +1,10 @@
 ---
 title: Fairness in Ethics
 description: A graphic novel story about the role of fairness in social animals.
-image: /stories/fairness/cover.png
-og:image: /stories/fairness/cover.png
+image: stories/fairness/cover.png
+og:image: stories/fairness/cover.png
+social:
+  cards: false
 ---
 # Fairness in Ethics
 ![Cover Image](./cover.png)

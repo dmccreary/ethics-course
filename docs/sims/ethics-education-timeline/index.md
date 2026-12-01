@@ -1,9 +1,9 @@
 ---
 title: Evolution of Ethics Education Timeline
 description: Interactive timeline tracing the development of ethics education from classical philosophy to modern approaches
-image: /sims/ethics-education-timeline/ethics-education-timeline.png
-og:image: /sims/ethics-education-timeline/ethics-education-timeline.png
-twitter:image: /sims/ethics-education-timeline/ethics-education-timeline.png
+image: sims/ethics-education-timeline/ethics-education-timeline.png
+og:image: sims/ethics-education-timeline/ethics-education-timeline.png
+twitter:image: sims/ethics-education-timeline/ethics-education-timeline.png
 social:
   cards: false
 ---

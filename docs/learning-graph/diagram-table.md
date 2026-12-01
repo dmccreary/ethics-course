@@ -61,5 +61,5 @@ hide:
 | 7 | [Choice Architecture Toolkit](../chapters/07-advocating-for-change/index.md#diagram-choice-architecture-toolkit) |  | Unknown | Not specified | 3 | Medium |  |
 | 7 | [Innovation Adoption Curve](../chapters/07-advocating-for-change/index.md#diagram-innovation-adoption-curve) |  | Unknown | Not specified | 2 | Easy |  |
 | 7 | [Neural Habituation to Wrongdoing](../chapters/07-advocating-for-change/index.md#diagram-neural-habituation-to-wrongdoing) |  | Diagram | Not specified | 0 | Easy |  |
-| 8 | [Data Credibility Pyramid for Capstone Research](../chapters/08-capstone-project/index.md#diagram-data-credibility-pyramid-for-capstone-research) |  | Unknown | Not specified | 0 | Easy |  |
-| 8 | [Impact Investment Decision Tree](../chapters/08-capstone-project/index.md#diagram-impact-investment-decision-tree) |  | Unknown | Not specified | 1 | Easy |  |
+| 8 | [Data Credibility Pyramid for Capstone Research](../chapters/09-capstone-project/index.md#diagram-data-credibility-pyramid-for-capstone-research) |  | Unknown | Not specified | 0 | Easy |  |
+| 8 | [Impact Investment Decision Tree](../chapters/09-capstone-project/index.md#diagram-impact-investment-decision-tree) |  | Unknown | Not specified | 1 | Easy |  |

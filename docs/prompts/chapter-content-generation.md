@@ -20,6 +20,6 @@ Run the chapter-content-generator skill on chapter 7
  In this chapter we take a deep dive into some of the fascinating studies in the Neurobiology of Morality.  We take a close look at how normal people make poor decisions that may benefit them in the short term, but have negative impact on themselves, their families and their society.  We then focus on Understanding Change Dynamics and how people and organizations change.
 
 
- Run the chapter-content-generator skill on chapter @docs/chapters/08-capstone-project/index.md
+ Run the chapter-content-generator skill on chapter @docs/chapters/09-capstone-project/index.md
 
  There is already a lot of content, but try to add some fun and encouraging text.  The weekly schedule should only be the last four weeks of this course.

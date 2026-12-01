@@ -107,14 +107,6 @@ This page provides an overview of all the interactive MicroSimulations available
 
     [:octicons-arrow-right-24: View MicroSim](./leverage-iceberg/index.md)
 
--   **[Industry Ranking Simulation](./ranking/index.md)**
-
-    :material-sort-numeric-ascending:{ .lg .middle }
-
-    Rank different industries by their ethical impact using various criteria.
-
-    [:octicons-arrow-right-24: View MicroSim](./ranking/index.md)
-
 -   **[Technology Adoption Curves](./technology-adoption/index.md)**
 
     ![Technology Adoption](./technology-adoption/technology-adoption.png)

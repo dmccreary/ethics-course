@@ -1,9 +1,9 @@
 ---
 title: AI Model Consensus - Champions of Fairness
 description: Interactive Venn diagram comparing which historical figures four AI models identified as champions of fairness
-image: /sims/fairness-venn/fairness-venn.png
-og:image: /sims/fairness-venn/fairness-venn.png
-twitter:image: /sims/fairness-venn/fairness-venn.png
+image: sims/fairness-venn/fairness-venn.png
+og:image: sims/fairness-venn/fairness-venn.png
+twitter:image: sims/fairness-venn/fairness-venn.png
 social:
   cards: false
 ---
@@ -281,7 +281,7 @@ Compare outputs from multiple AI chatbots on the same fairness question. Documen
 
 ## Source Files
 
-- [Claude response](../chapters/08-fairness/claude.md)
-- [OpenAI response](../chapters/08-fairness/openai.md)
-- [Grok response](../chapters/08-fairness/grok.md)
-- [DeepSeek response](../chapters/08-fairness/deepseek.md)
+- [Claude response](../../chapters/08-fairness/claude.md)
+- [OpenAI response](../../chapters/08-fairness/openai.md)
+- [Grok response](../../chapters/08-fairness/grok.md)
+- [DeepSeek response](../../chapters/08-fairness/deepseek.md)

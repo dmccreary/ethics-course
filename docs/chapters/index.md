@@ -19,7 +19,7 @@ Meadows' leverage points framework, intervention hierarchy, behavioral economics
 
 7. [The Neurobiology of Moral Decision-Making](07-advocating-for-change/index.md) - , intervention hierarchy, behavioral economics, nudge theory, choice architecture, and advocacy strategies.
 
-8. [Reform, Corporate Responsibility, and Capstone](08-capstone-project/index.md) - Covers communication strategies, data visualization, reform proposals, corporate responsibility, ESG metrics, sustainability reporting, and capstone project implementation.
+8. [Reform, Corporate Responsibility, and Capstone](09-capstone-project/index.md) - Covers communication strategies, data visualization, reform proposals, corporate responsibility, ESG metrics, sustainability reporting, and capstone project implementation.
 
 ## How to Use This Textbook
 
