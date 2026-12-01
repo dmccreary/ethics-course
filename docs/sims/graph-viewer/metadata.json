@@ -46,10 +46,11 @@
     "map"
   ],
   "learningObjectives": [
-    "Understand the mathematical concept of learning graph viewer",
-    "Apply learning graph viewer to solve problems",
-    "Visualize and interpret learning graph viewer relationships",
-    "Experiment with parameters to observe their effects on learning graph viewer"
+    "Identify the 13 taxonomy categories of the Data-Driven Ethics learning graph using the color-coded legend",
+    "Trace prerequisite dependencies between course concepts by following the directed edges of the concept network",
+    "Locate a specific concept with the type-ahead search and inspect its incoming and outgoing dependencies",
+    "Evaluate the completeness of the learning graph by using the orphan count to find concepts with no connections",
+    "Design a study sequence by filtering categories so foundation concepts are mastered before advanced topics"
   ],
   "pedagogical": {
     "pattern": "reference",

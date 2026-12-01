@@ -25,5 +25,11 @@
     "prerequisites": ["basic understanding of classification", "understanding of true/false positives"],
     "estimatedTime": "20-30 minutes",
     "interactionType": "parameter-adjustment"
+<<<<<<< HEAD
+=======
+  },
+  "search": {
+    "showcase": true
+>>>>>>> 758b8069fdf6d8340e48e59bebcddc26506f2322
   }
 }

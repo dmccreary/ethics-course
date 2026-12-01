@@ -40,9 +40,11 @@
     "map"
   ],
   "learningObjectives": [
-    "Understand the mathematical concept of evolution of ethics education timeline",
-    "Apply evolution of ethics education timeline to solve problems",
-    "Visualize and interpret evolution of ethics education timeline relationships"
+    "Sequence the three eras of ethics education, Classical Philosophy (500 BCE-1950), Applied Ethics (1950-2000), and Data Ethics (2000-present), and place a given milestone in the correct era",
+    "Identify landmark developments including Greek virtue ethics, Kant's categorical imperative, Mill's utilitarianism, Rawls' Theory of Justice, the Belmont Report, and the Cambridge Analytica scandal",
+    "Distinguish duty-based, consequentialist, and virtue-based reasoning by the milestone that introduced each",
+    "Explain how the Applied Ethics era institutionalized ethical review in research protocols and professional practice rather than leaving it to individual reflection",
+    "Evaluate how data-driven ethics extends earlier philosophical frameworks with empirical tools for measuring harm, instead of replacing them"
   ],
   "pedagogical": {
     "pattern": "demonstration",

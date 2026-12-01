@@ -41,10 +41,11 @@
     "map"
   ],
   "learningObjectives": [
-    "Understand the mathematical concept of harmful industries bubble chart",
-    "Apply harmful industries bubble chart to solve problems",
-    "Visualize and interpret harmful industries bubble chart relationships",
-    "Experiment with parameters to observe their effects on harmful industries bubble chart"
+    "Interpret each bubble's position as gross harm to people (y-axis) versus gross harm to planet (x-axis), with bubble size encoding economic impact",
+    "Distinguish gross harm from net harm and explain why industry benefits are excluded from this chart",
+    "Compare the 17 industries to identify which cause high harm on both dimensions (upper-right quadrant) versus low harm on both",
+    "Identify industries with disproportionate harm relative to economic contribution by comparing bubble size to position",
+    "Evaluate the limitations of gross-harm rankings for industries such as AI and Healthcare whose large benefits are not counted"
   ],
   "pedagogical": {
     "pattern": "demonstration",

@@ -44,10 +44,11 @@
     "map"
   ],
   "learningObjectives": [
-    "Understand the mathematical concept of technology adoption curve infographic",
-    "Apply technology adoption curve infographic to solve problems",
-    "Visualize and interpret technology adoption curve infographic relationships",
-    "Experiment with parameters to observe their effects on technology adoption curve infographic"
+    "Identify the five adopter categories of the Technology Adoption Lifecycle (Innovators, Early Adopters, Early Majority, Late Majority, Laggards) and their approximate population percentages",
+    "Compare the risk tolerance and strategic motivations of Innovators versus Laggards when new technology appears",
+    "Explain how the bell-curve shape shows that the Early and Late Majority together account for most adopters",
+    "Evaluate where an organization sits on the adoption curve based on the timing of its past technology decisions",
+    "Predict the risks and opportunities of adopting a technology such as AI early versus late in the lifecycle"
   ],
   "pedagogical": {
     "pattern": "assessment",

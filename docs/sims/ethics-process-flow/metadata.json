@@ -35,18 +35,16 @@
     "network"
   ],
   "learningObjectives": [
-    "Understand the key concepts of data-driven ethics process flow",
-    "Explore data-driven ethics process flow through interactive visualization",
-    "Apply knowledge of data-driven ethics process flow to solve problems",
-    "Experiment with parameters to observe their effects on data-driven ethics process flow"
+    "Identify the six steps of the data-driven ethics process (Identify, Quantify, Analyze, Map, Evaluate, Target) and the phase each belongs to",
+    "Explain how measurement frameworks such as DALYs and social cost accounting are used to quantify the magnitude of harm",
+    "Distinguish root causes from symptoms when tracing the causal mechanisms by which harm propagates through a system",
+    "Trace the feedback loop from Target back to Identify and explain why ethical analysis is an iterative process",
+    "Compare the Research, Synthesis, and Action phases by the analytical question each phase answers"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "assessment",

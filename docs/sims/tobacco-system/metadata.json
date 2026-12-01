@@ -6,7 +6,7 @@
   "subject": "Systems Thinking, Ethics, Public Health",
   "type": "Interactive Visualization",
   "format": "text/html",
-  "identifier": "tobacco-system-microsim-v1",
+  "identifier": "https://dmccreary.github.io/ethics-course/sims/tobacco-system/",
   "language": "en",
   "rights": "CC BY-NC-SA 4.0",
   "educationalLevel": "High School, Undergraduate",
@@ -50,10 +50,11 @@
     "simulation"
   ],
   "learningObjectives": [
-    "Understand the key concepts of tobacco industry system components",
-    "Explore tobacco industry system components through interactive visualization",
-    "Apply knowledge of tobacco industry system components to solve problems",
-    "Experiment with parameters to observe their effects on tobacco industry system components"
+    "Identify the four stakeholder categories in the tobacco system (Industry, Government, Health, Society) and example components of each",
+    "Distinguish the four connection types linking stakeholders: money flows, information/influence, products, and regulatory actions",
+    "Explain how regulatory capture, information asymmetry, and externalized healthcare costs create problematic dynamics in the tobacco system",
+    "Trace how an intervention at one node, such as stricter advertising rules, ripples through connected stakeholders",
+    "Evaluate which stakeholder connections create conflicts of interest using the problematic-connection filter"
   ],
   "bloomsTaxonomy": [
     "Remember",

@@ -123,18 +123,15 @@
     "map"
   ],
   "learningObjectives": [
-    "Understand the key concepts of this concept",
-    "Explore this concept through interactive visualization",
-    "Apply knowledge of this concept to solve problems",
-    "Test understanding of this concept through interactive exercises"
+    "Identify common cognitive biases in realistic scenarios",
+    "Distinguish between similar biases such as cherry picking and confirmation bias",
+    "Explain why specific reasoning patterns qualify as biased thinking",
+    "Apply bias recognition skills to evaluate arguments and data presentations"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "assessment",

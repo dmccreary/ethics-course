@@ -103,18 +103,16 @@
     "simulation"
   ],
   "learningObjectives": [
-    "Understand the key concepts of leverage points iceberg",
-    "Explore leverage points iceberg through interactive visualization",
-    "Apply knowledge of leverage points iceberg to solve problems",
-    "Experiment with parameters to observe their effects on leverage points iceberg"
+    "Identify the four intervention zones in Donella Meadows' leverage-point hierarchy: Shallow, Structural, Deep, and Transformative",
+    "Explain the iceberg metaphor: surface interventions like parameters and subsidies are visible but weak, while hidden deeper interventions are transformative",
+    "Compare the effectiveness of adjusting system parameters versus changing information flows, rules, goals, or paradigms",
+    "Distinguish why surface-level policy fixes often fail to produce lasting change in complex systems",
+    "Identify which leverage level a proposed change strategy targets and predict its likely depth of impact"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "worked-example",

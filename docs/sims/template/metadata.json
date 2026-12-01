@@ -36,10 +36,10 @@
     "interactive-demo"
   ],
   "learningObjectives": [
-    "Understand the mathematical concept of a title under 60 characters.",
-    "Apply a title under 60 characters. to solve problems",
-    "Visualize and interpret a title under 60 characters. relationships",
-    "Experiment with parameters to observe their effects on a title under 60 characters."
+    "Identify how the amplitude slider changes the height of the sine wave without changing its frequency",
+    "Explain the inverse relationship between period and frequency as the period slider is adjusted",
+    "Predict how increasing the phase slider shifts the sine wave horizontally along the x-axis",
+    "Compare sine waves with different amplitude, period, and phase settings to describe each parameter's independent effect"
   ],
   "pedagogical": {
     "pattern": "exploration",
