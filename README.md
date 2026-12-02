@@ -50,6 +50,7 @@ By completing this course, students will be able to:
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Modern documentation theme
+- **[Zensical](https://zensical.org)** - the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[GitHub Pages](https://pages.github.com/)** - Hosting and deployment
 
 ## 🚀 Quick Start
@@ -68,12 +69,14 @@ By completing this course, students will be able to:
 
 2. **Install dependencies**
    ```bash
-   pip install mkdocs mkdocs-material
+   pip install mkdocs mkdocs-material   # the established builder
+   pip install zensical                 # the new one
    ```
 
 3. **Serve locally**
    ```bash
    mkdocs serve
+   zensical serve
    ```
 
 4. **View the site**
@@ -83,6 +86,7 @@ By completing this course, students will be able to:
 
 ```bash
 mkdocs build
+zensical build -s
 ```
 
 The built site will be in the `site/` directory.
